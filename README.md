@@ -77,7 +77,7 @@ Kurdish is an Indo-European language spoken by the Kurdish people. This reposito
 
 ### Machine Translation
 
-*(This section is intentionally left empty.)*
+- [Wergêr](https://github.com/cybergah/werger-translate) - Free, open-source translator app for Kurdish and other languages. Works offline and online, translates text, documents and images (OCR). Android and Windows.
 
 ### Speech Recognition
 
@@ -112,7 +112,7 @@ Kurdish is an Indo-European language spoken by the Kurdish people. This reposito
 
 ## Communities and Organizations
 
-*(This section is intentionally left empty.)*
+- [Cybergah Lab](https://t.me/cybergahlab) - Telegram community for security, OSINT, local AI and software, in Kurmanji, Turkish and English. Works on open-source Kurdish language tools.
 
 ## Contributing
 
