@@ -1,5 +1,7 @@
 # Awesome Kurdish 
 
+English · [Kurmancî](README.kmr.md)
+
 > A curated list of awesome resources for the Kurdish language, including tools, libraries, datasets, and works in the computer science field to help the academic advancement of the language.
 
 Kurdish is an Indo-European language spoken by the Kurdish people. This repository aims to gather significant resources related to the Kurdish language in the fields of computer science, linguistics, and technology.
