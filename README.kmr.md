@@ -35,9 +35,6 @@ Kurdî zimanekî Hind-Ewropî ye ku gelê Kurd pê diaxive. Armanca vê depoyê 
 ### Komên Daneyan
 
 - [Data.krd](https://data.krd/) - DataKrd xwe terxan kiriye ku komên daneyan ên Kurdî ji bo hemûyan gihîştbar bike.
-- [Kurdish Songs](https://www.kaggle.com/datasets/jagaryousef/5000-kurdish-songs) - Zêdetirî 5000 stranên Kurdî (Kurmancî) bi hunermendên wan re.
-- [Kurdish (Kurmanji) Proverbs](https://www.kaggle.com/datasets/jagaryousef/kurdish-kurmanji-proverbs) - Hevokên Kurdî (Kurmancî) yên kurt (bi rastî gotinên pêşiyan) ku dikarin ji bo armancên testkirinê werin bikaranîn.
-- [Kurdish Words](https://www.kaggle.com/datasets/jagaryousef/60000-kurdish-words) - Ev dane ji çavkaniyên cuda hatine berhevkirin û zêdetirî 60000 peyvên Kurdî yên Kurmancî tê de hene.
 - [Sorani Tweet Sent Dataset (STSD)](https://data.mendeley.com/datasets/8r5cttwh7f/2) - 24,668 daneyên Twitterê yên etîketkirî ji bo Kurdiya Soranî.
 - [Kurdish News Dataset Headlines (KNDH) through Multiclass Classification](https://data.mendeley.com/datasets/kb7vvkg2th/2) - Nivîsên Kurdiya Soranî yên ji bo NLPyê bi awayekî otomatîk etîketkirî.
 - [Medical Sentiment Analysis Dataset for Kurdish Short Text over Social Media](https://data.mendeley.com/datasets/f2yfz4r9fr/1) - Nivîsên Kurdiya Soranî yên wekî bijîşkî û ne-bijîşkî etîketkirî.
@@ -88,7 +85,7 @@ Kurdî zimanekî Hind-Ewropî ye ku gelê Kurd pê diaxive. Armanca vê depoyê 
 
 ### Ji Nivîsê bo Axaftinê
 
-- [Kurmanji Text-to-Speech (HF)](https://huggingface.co/spaces/amedcj/kmr_tts) - Bernameya Nivîs-bo-Deng ya bi kurmancî - Kurmanji Text-to-Speech.
+- [Kurmanji Text-to-Speech (HF)](https://huggingface.co/spaces/amedcj/Kurdish_XTTS_Space_V2) - Bernameya Nivîs-bo-Deng ya bi kurmancî - Kurmanji Text-to-Speech.
 - [AsoSoft-TTS-Speech-Corpus-for-Central-Kurdish](https://github.com/AsoSoft/AsoSoft-TTS-Speech-Corpus-for-Central-Kurdish) - Daneyên axaftinê bi zimanê Kurdî û çavkaniyên pê ve girêdayî yên wekî etîketan di nav çavkaniyên zimên ên herî girîng de ne ku ji bo lêkolînên NLPyê û sepanên wekî senteza axaftinê û naskirina axaftinê ya otomatîk hewce ne. Di çarçoveya vê projeyê de daneyên axaftinê ji bo Kurdiya Navîn hatin çêkirin û berhevkirin da ku di senteza axaftinê û naskirina axaftinê ya otomatîk de werin bikaranîn. Ji bo çêkirina vê korpusê 21 saet axaftin hatiye tomarkirin û transkrîbekirin.
 - [Kurdish TTS](https://www.kurdishtts.com/) - Hêza teknolojiya Ji Nivîsê bo Axaftinê ya Kurdiya Soranî û Kurmancî bi temamî belaş biceribîne. Nivîsa xwe veguherîne axaftina Kurdî ya bi dengê xwezayî, bi piştgiriya her du zaravayên sereke.
 
