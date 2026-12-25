@@ -33,9 +33,6 @@ Kurdish is an Indo-European language spoken by the Kurdish people. This reposito
 ### Datasets
 
 - [Data.krd](https://data.krd/) - DataKrd is dedicated to making Kurdish datasets accessible to all.
-- [Kurdish Songs](https://www.kaggle.com/datasets/jagaryousef/5000-kurdish-songs) - More than 5000 Kurdish (Kurmanji) songs with their artists.
-- [Kurdish (Kurmanji) Proverbs](https://www.kaggle.com/datasets/jagaryousef/kurdish-kurmanji-proverbs) - Short Kurdish (Kurmanji) sentences (actually proverbs) can be used for testing purposes.
-- [Kurdish Words](https://www.kaggle.com/datasets/jagaryousef/60000-kurdish-words) - This data is collected from different sources and it includes more than 60000 Kurdish Kurmanji words.
 - [Sorani Tweet Sent Dataset (STSD)](https://data.mendeley.com/datasets/8r5cttwh7f/2) - 24,668 labeled Twitter data for Kurdish Sorani.
 - [Kurdish News Dataset Headlines (KNDH) through Multiclass Classification](https://data.mendeley.com/datasets/kb7vvkg2th/2) - Kurdish Sorani texts labeled automatically for NLP.
 - [Medical Sentiment Analysis Dataset for Kurdish Short Text over Social Media](https://data.mendeley.com/datasets/f2yfz4r9fr/1) - Sorani Kurdish texts labeled as medical and non-medical.
@@ -86,7 +83,7 @@ Kurdish is an Indo-European language spoken by the Kurdish people. This reposito
 
 ### Text-to-Speech
 
-- [Kurmanji Text-to-Speech (HF)](https://huggingface.co/spaces/amedcj/kmr_tts) - Bernameya Nivîs-bo-Deng ya bi kurmancî - Kurmanji Text-to-Speech.
+- [Kurmanji Text-to-Speech (HF)](https://huggingface.co/spaces/amedcj/Kurdish_XTTS_Space_V2) - Bernameya Nivîs-bo-Deng ya bi kurmancî - Kurmanji Text-to-Speech.
 - [AsoSoft-TTS-Speech-Corpus-for-Central-Kurdish](https://github.com/AsoSoft/AsoSoft-TTS-Speech-Corpus-for-Central-Kurdish) - Speech data in the Kurdish language and associated resources such as tags are among the most essential language resources needed for NLP research and applications such as speech synthesis and automatic speech recognition, etc. Speech data for Central Kurdish was created and gathered to use in speech synthesis and automatic speech recognition as part of this project. In order to create this corpus, 21 hours of speech have been recorded and transcribed.
 - [Kurdish TTS](https://www.kurdishtts.com/) - Experience the power of Kurdish Sorani and Kurmanji Text-to-Speech technology, completely free. Transform your text into natural-sounding Kurdish speech, supporting both major dialects.
 
