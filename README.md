@@ -86,7 +86,7 @@ Kurdish is an Indo-European language spoken by the Kurdish people. This reposito
 
 ### Text-to-Speech
 
-- [Kurmanji Text-to-Speech (HF)](https://huggingface.co/spaces/amedcj/kmr_tts) - Bernameya Nivîs-bo-Deng ya bi kurmancî - Kurmanji Text-to-Speech.
+- [Kurmanji Text-to-Speech (HF)](https://huggingface.co/spaces/amedcj/Kurdish_XTTS_Space_V2) - Bernameya Nivîs-bo-Deng ya bi kurmancî - Kurmanji Text-to-Speech.
 - [AsoSoft-TTS-Speech-Corpus-for-Central-Kurdish](https://github.com/AsoSoft/AsoSoft-TTS-Speech-Corpus-for-Central-Kurdish) - Speech data in the Kurdish language and associated resources such as tags are among the most essential language resources needed for NLP research and applications such as speech synthesis and automatic speech recognition, etc. Speech data for Central Kurdish was created and gathered to use in speech synthesis and automatic speech recognition as part of this project. In order to create this corpus, 21 hours of speech have been recorded and transcribed.
 - [Kurdish TTS](https://www.kurdishtts.com/) - Experience the power of Kurdish Sorani and Kurmanji Text-to-Speech technology, completely free. Transform your text into natural-sounding Kurdish speech, supporting both major dialects.
 
